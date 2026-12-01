@@ -1,13 +1,17 @@
 <?php
+
+use Twig\Environment;
+
 /**
  * Class for creating indexes.
  */
 class Indexer {
 
-  protected $twig;
-  protected $tz;
+  protected Environment $twig;
+  protected DateTimeZone $tz;
+  protected array $type_labels;
 
-  function __construct(Twig_Environment $twig, DateTimeZone $tz) {
+  function __construct(Environment $twig, DateTimeZone $tz) {
     $this->twig = $twig;
     $this->tz = $tz;
     $this->type_labels = array(

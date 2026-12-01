@@ -1,12 +1,15 @@
 {
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/thePanz/Twig-Extension-Number"
-        }
-    ],
+    "name": "adamfranco/curvature-site",
+    "description": "Generates static index pages for a directory tree of Curvature KML/KMZ files.",
+    "type": "project",
     "require": {
-        "twig/twig": "~1.0",
-        "pnz/twig-extension-number": "1.x"
+        "php": ">=8.2",
+        "twig/twig": "^3.0"
+    },
+    "autoload": {
+        "classmap": ["lib/"]
+    },
+    "config": {
+        "sort-packages": true
     }
 }
